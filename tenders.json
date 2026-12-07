@@ -1,5 +1,13 @@
 [
   {
+    "id": "PRB-07122026-1",
+    "title": "Wall Putty, Distemper & Waterproofing Renovation Work",
+    "dept": "PMC",
+    "cost": "₹4,20,000",
+    "date": "2026-11-30",
+    "link": "https://tender.nprocure.com/"
+  },
+  {
     "id": "PRB-06122026-1",
     "title": "Solar Panel Maintenance & Electrical Wiring Services",
     "dept": "JILLA PANCHAYAT",
@@ -148,14 +156,6 @@
     "title": "Solar Panel Maintenance & Electrical Wiring Services",
     "dept": "IRRIGATION",
     "cost": "₹8,50,000",
-    "date": "2026-11-30",
-    "link": "https://tender.nprocure.com/"
-  },
-  {
-    "id": "PRB-17112026-1",
-    "title": "JCB, Dumper & Heavy Vehicle Rental Transport Contract",
-    "dept": "IRRIGATION",
-    "cost": "₹25,00,000",
     "date": "2026-11-30",
     "link": "https://tender.nprocure.com/"
   }
