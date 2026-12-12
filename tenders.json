@@ -1,5 +1,13 @@
 [
   {
+    "id": "PRB-12122026-1",
+    "title": "Tractor & Water Tanker Supply Services for Porbandar Sites",
+    "dept": "R&B",
+    "cost": "₹1,50,000",
+    "date": "2026-11-30",
+    "link": "https://tender.nprocure.com/"
+  },
+  {
     "id": "PRB-11122026-1",
     "title": "Cement, Ret (Sand) & Construction Material Supply Work",
     "dept": "GETCO",
@@ -148,14 +156,6 @@
     "title": "Gravel, Aggregate & Metal Material Supply for Site Work",
     "dept": "PMC",
     "cost": "₹8,50,000",
-    "date": "2026-11-30",
-    "link": "https://tender.nprocure.com/"
-  },
-  {
-    "id": "PRB-22112026-1",
-    "title": "Government Office & School Building Painting Work",
-    "dept": "NAGARPALIKA",
-    "cost": "₹4,20,000",
     "date": "2026-11-30",
     "link": "https://tender.nprocure.com/"
   }
