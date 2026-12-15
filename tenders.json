@@ -1,5 +1,13 @@
 [
   {
+    "id": "PRB-15122026-1",
+    "title": "Cement, Ret (Sand) & Construction Material Supply Work",
+    "dept": "R&B",
+    "cost": "₹12,00,000",
+    "date": "2026-11-30",
+    "link": "https://tender.nprocure.com/"
+  },
+  {
     "id": "PRB-14122026-1",
     "title": "Tractor & Water Tanker Supply Services for Porbandar Sites",
     "dept": "PGVCL",
@@ -148,14 +156,6 @@
     "title": "Wall Putty, Distemper & Waterproofing Renovation Work",
     "dept": "IRRIGATION",
     "cost": "₹4,20,000",
-    "date": "2026-11-30",
-    "link": "https://tender.nprocure.com/"
-  },
-  {
-    "id": "PRB-25112026-1",
-    "title": "Government Office & School Building Painting Work",
-    "dept": "JILLA PANCHAYAT",
-    "cost": "₹1,50,000",
     "date": "2026-11-30",
     "link": "https://tender.nprocure.com/"
   }
