@@ -1,5 +1,13 @@
 [
   {
+    "id": "PRB-28122026-1",
+    "title": "Gravel, Aggregate & Metal Material Supply for Site Work",
+    "dept": "IRRIGATION",
+    "cost": "₹12,00,000",
+    "date": "2026-11-30",
+    "link": "https://tender.nprocure.com/"
+  },
+  {
     "id": "PRB-27122026-1",
     "title": "PMC Water Drainage Line Cleaning & Labour Contract",
     "dept": "PMC",
@@ -148,14 +156,6 @@
     "title": "Masonry, RCC Work & Civil Construction Manpower Supply",
     "dept": "JILLA PANCHAYAT",
     "cost": "₹8,50,000",
-    "date": "2026-11-30",
-    "link": "https://tender.nprocure.com/"
-  },
-  {
-    "id": "PRB-08122026-1",
-    "title": "Cement, Ret (Sand) & Construction Material Supply Work",
-    "dept": "PMC",
-    "cost": "₹25,00,000",
     "date": "2026-11-30",
     "link": "https://tender.nprocure.com/"
   }
