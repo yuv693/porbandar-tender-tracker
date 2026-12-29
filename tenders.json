@@ -1,5 +1,13 @@
 [
   {
+    "id": "PRB-29122026-1",
+    "title": "Street Light Installation & Maintenance Work (Porbandar/Ranavav)",
+    "dept": "PGVCL",
+    "cost": "₹1,50,000",
+    "date": "2026-11-30",
+    "link": "https://tender.nprocure.com/"
+  },
+  {
     "id": "PRB-28122026-1",
     "title": "Gravel, Aggregate & Metal Material Supply for Site Work",
     "dept": "IRRIGATION",
@@ -148,14 +156,6 @@
     "title": "Masonry, RCC Work & Civil Construction Manpower Supply",
     "dept": "NAGARPALIKA",
     "cost": "₹12,00,000",
-    "date": "2026-11-30",
-    "link": "https://tender.nprocure.com/"
-  },
-  {
-    "id": "PRB-09122026-1",
-    "title": "Masonry, RCC Work & Civil Construction Manpower Supply",
-    "dept": "JILLA PANCHAYAT",
-    "cost": "₹8,50,000",
     "date": "2026-11-30",
     "link": "https://tender.nprocure.com/"
   }
